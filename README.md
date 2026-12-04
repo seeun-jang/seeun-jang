@@ -21,11 +21,11 @@ I like turning an idea into something people can actually open and use: every fe
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/seeun-jang/NEXTERA"><img src="https://raw.githubusercontent.com/seeun-jang/NEXTERA/main/assets/nextera_banner.png" alt="NEXTERA" width="100%"></a>
-<h3><a href="https://github.com/seeun-jang/NEXTERA">NEXTERA</a></h3>
-Decision agent for GPU data-center operations. It spots overheating and deadline incidents, plans a fix with the Zoro-1 model, then runs safety checks and human approval before acting.<br>
-<sub>Trillion Agent AI Hackathon 2026 · Track 1</sub><br>
-<b><a href="https://my-hemo8s1z.gobrev.dev">Live demo</a></b> · <a href="https://my-hemo8s1z.gobrev.dev/?tour=1">2-min tour</a>
+<a href="https://github.com/seeun-jang/streamlit-lab"><img src="https://raw.githubusercontent.com/seeun-jang/streamlit-lab/main/assets/glucobridge_banner.png" alt="GlucoBridge" width="100%"></a>
+<h3><a href="https://github.com/seeun-jang/streamlit-lab">GlucoBridge</a></h3>
+Bilingual (KO/EN) blood-glucose journal with condition-based statistics, AI explanations and printable reports for doctor visits.<br>
+<sub>Streamlit · Gemini · Prototype</sub><br>
+<b><a href="https://glucobridge-seeun.streamlit.app/">Live app</a></b>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/seeun-jang/prism-ai-app"><img src="https://raw.githubusercontent.com/seeun-jang/prism-ai-app/main/assets/prism_banner.png" alt="PRISM AI" width="100%"></a>
@@ -37,11 +37,27 @@ Multimodal assistant that reads a competition poster and recommends the books an
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/seeun-jang/streamlit-lab"><img src="https://raw.githubusercontent.com/seeun-jang/streamlit-lab/main/assets/glucobridge_banner.png" alt="GlucoBridge" width="100%"></a>
-<h3><a href="https://github.com/seeun-jang/streamlit-lab">GlucoBridge</a></h3>
-Bilingual (KO/EN) blood-glucose journal with condition-based statistics, AI explanations and printable reports for doctor visits.<br>
-<sub>Streamlit · Gemini · Prototype</sub><br>
-<b><a href="https://glucobridge-seeun.streamlit.app/">Live app</a></b>
+<a href="https://github.com/seeun-jang/LOOP-AI-DB"><img src="https://raw.githubusercontent.com/seeun-jang/seeun-jang/main/assets/loop-light.jpg" alt="LOOP AI" width="100%"></a>
+<h3><a href="https://github.com/seeun-jang/LOOP-AI-DB">LOOP AI</a></h3>
+Study management system that links each learning session with AI Q&amp;A, practice problems and progress statistics. Built as a web service and as a Java desktop edition.<br>
+<sub>FastAPI · PostgreSQL · Java Swing · Oracle</sub><br>
+<b><a href="https://loop-ai-db.onrender.com">Live app</a></b> · <a href="https://github.com/seeun-jang/JavaTermProject">Desktop edition</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/seeun-jang/NEXTERA"><img src="https://raw.githubusercontent.com/seeun-jang/seeun-jang/main/assets/nextera-light.png" alt="NEXTERA" width="100%"></a>
+<h3><a href="https://github.com/seeun-jang/NEXTERA">NEXTERA</a></h3>
+Decision agent for GPU data-center operations. It spots overheating and deadline incidents, plans a fix with the Zoro-1 model, then runs safety checks and human approval before acting.<br>
+<sub>Trillion Agent AI Hackathon 2026 · Track 1</sub><br>
+<b><a href="https://my-hemo8s1z.gobrev.dev">Live demo</a></b> · <a href="https://my-hemo8s1z.gobrev.dev/?tour=1">2-min tour</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/seeun-jang/ThePolyMate"><img src="https://raw.githubusercontent.com/seeun-jang/seeun-jang/main/assets/polymate.jpg" alt="Poly-Mate" width="100%"></a>
+<h3><a href="https://github.com/seeun-jang/ThePolyMate">Poly-Mate</a></h3>
+Personal dashboard with Poly, a corgi companion, that keeps study plans, schedules, health and ideas in one place.<br>
+<sub>React · Custom themes</sub><br>
+<b><a href="https://seeun-jang.github.io/ThePolyMate/">Live app</a></b>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/seeun-jang/RE-ROLL"><img src="https://raw.githubusercontent.com/seeun-jang/seeun-jang/main/assets/reroll.jpg" alt="RE:ROLL" width="100%"></a>
@@ -49,22 +65,6 @@ Bilingual (KO/EN) blood-glucose journal with condition-based statistics, AI expl
 Five-player online fantasy party game: win AI-powered mini-games, then roll the dice to turn the board around.<br>
 <sub>JavaScript · Python · WebSocket · Gemini</sub><br>
 <b><a href="https://reroll-party.onrender.com/party/">Play</a></b>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/seeun-jang/LOOP-AI-DB"><img src="https://raw.githubusercontent.com/seeun-jang/seeun-jang/main/assets/loop.jpg" alt="LOOP AI" width="100%"></a>
-<h3><a href="https://github.com/seeun-jang/LOOP-AI-DB">LOOP AI</a></h3>
-Study management system that links each learning session with AI Q&amp;A, practice problems and progress statistics. Built as a web service and as a Java desktop edition.<br>
-<sub>FastAPI · PostgreSQL · Java Swing · Oracle</sub><br>
-<b><a href="https://loop-ai-db.onrender.com">Live app</a></b> · <a href="https://github.com/seeun-jang/JavaTermProject">Desktop edition</a>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/seeun-jang/ThePolyMate"><img src="https://raw.githubusercontent.com/seeun-jang/seeun-jang/main/assets/polymate.jpg" alt="Poly-Mate" width="100%"></a>
-<h3><a href="https://github.com/seeun-jang/ThePolyMate">Poly-Mate</a></h3>
-Personal dashboard with Poly, a corgi companion, that keeps study plans, schedules, health and ideas in one place.<br>
-<sub>React · Custom themes</sub><br>
-<b><a href="https://seeun-jang.github.io/ThePolyMate/">Live app</a></b>
 </td>
 </tr>
 </table>
