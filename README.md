@@ -4,10 +4,12 @@ I'm an undergraduate in **AI Software Engineering** based in Seoul, still early 
 I care about taking an idea all the way to something people can open and use, so most of the projects below are deployed and live. I'm open to internships and early-career roles, in Korea and abroad.
 
 **Highlights**
-- **Hackathon**: Built [NEXTERA](https://github.com/seeun-jang/NEXTERA), a decision agent for GPU data-center operations, for the Trillion Agent AI Hackathon 2026 (Track 1).
-- **Contest entry**: Submitted [Uni-Study](https://github.com/seeun-jang/uni-study), an AI study-routine dashboard, to the 2026 Microsoft vibe-coding contest.
+- **Hackathons**: two completed, one more coming up soon.
+  - [NEXTERA](https://github.com/seeun-jang/NEXTERA): decision agent for GPU data-center operations, built for the Trillion Agent AI Hackathon 2026 (Track 1).
+  - [Uni-Study](https://github.com/seeun-jang/uni-study): AI study-routine dashboard, built for the 2026 Microsoft vibe-coding hackathon.
 - **Team lead, RE:ROLL**: Led an online party-game team and owned the UI/UX, audio-visual assets, final integration and presentation.
 - **Team lead, PMPH**: Led a four-person, eight-week robotics project, [HazardScout-AI](https://github.com/seeun-jang/HazardScout-AI), planning the project and designing the robot's situation-assessment logic.
+- **Tutoring program**: Built [Who Is AI?](https://github.com/seeun-jang/Who-is-AI), a real-time five-player social deduction game with a hidden AI player.
 - **Clubs**: Java club (Poly-Mate and Java mini-projects) and PASS (C and algorithms).
 
 <p>
@@ -80,9 +82,9 @@ Five-player online fantasy party game: win AI-powered mini-games, then roll the 
 
 | Project | What it is | Link |
 |---|---|---|
-| [Uni-Study](https://github.com/seeun-jang/uni-study) | AI study-routine dashboard for university students · Microsoft vibe-coding contest entry | [Live](https://seeun-jang.github.io/uni-study/) |
+| [Uni-Study](https://github.com/seeun-jang/uni-study) | AI study-routine dashboard for university students · 2026 Microsoft vibe-coding hackathon entry | [Live](https://seeun-jang.github.io/uni-study/) |
 | [VERDICT COURT](https://github.com/seeun-jang/verdict-ai-arena) | Retro courtroom visual-novel debate game against AI | [Live](https://verdict-ai-arena-seeun.streamlit.app/) |
-| [Who Is AI?](https://github.com/seeun-jang/Who-is-AI) | Real-time 5-player social deduction game with an AI impostor | [Live](https://seeun-jang.github.io/Who-is-AI/) |
+| [Who Is AI?](https://github.com/seeun-jang/Who-is-AI) | Real-time 5-player social deduction game with an AI impostor · tutoring program project | [Live](https://seeun-jang.github.io/Who-is-AI/) |
 | [HazardScout-AI](https://github.com/seeun-jang/HazardScout-AI) | AI robot arm for inspecting hazardous environments · team project | |
 | [Aoi Rin's Diary](https://github.com/seeun-jang/AoiRinGame) | Web visual novel with branching choices and multiple endings | [Play](https://seeun-jang.github.io/AoiRinGame/) |
 
