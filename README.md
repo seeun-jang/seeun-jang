@@ -1,7 +1,14 @@
-# Seeun Jang
+# Seeun (Meline) Jang
 
-**AI Software Engineering student** who designs, builds and ships AI-powered apps end to end, from LLM agents and multimodal tools to full-stack web services and games.
-I like turning an idea into something people can actually open and use: every featured project below is deployed and live.
+I'm an undergraduate in **AI Software Engineering** based in Seoul, still early in my journey and learning by building. My work so far ranges from Java, C and database coursework to LLM agents, multimodal AI apps and real-time multiplayer web games.
+I care about taking an idea all the way to something people can open and use, so most of the projects below are deployed and live. I'm open to internships and early-career roles, in Korea and abroad.
+
+**Highlights**
+- **Hackathon**: Built [NEXTERA](https://github.com/seeun-jang/NEXTERA), a decision agent for GPU data-center operations, for the Trillion Agent AI Hackathon 2026 (Track 1).
+- **Contest entry**: Submitted [Uni-Study](https://github.com/seeun-jang/uni-study), an AI study-routine dashboard, to the 2026 Microsoft vibe-coding contest.
+- **Team lead, RE:ROLL**: Led an online party-game team and owned the UI/UX, audio-visual assets, final integration and presentation.
+- **Team lead, PMPH**: Led a four-person, eight-week robotics project, [HazardScout-AI](https://github.com/seeun-jang/HazardScout-AI), planning the project and designing the robot's situation-assessment logic.
+- **Clubs**: Java club (Poly-Mate and Java mini-projects) and PASS (C and algorithms).
 
 <p>
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
