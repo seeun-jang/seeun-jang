@@ -48,9 +48,9 @@
 | [Uni-Study](https://github.com/seeun-jang/uni-study) | 대학생을 위한 AI 학습 루틴 대시보드 · 2026 Microsoft 입코딩 대회 출품작 | [실행](https://seeun-jang.github.io/uni-study/) |
 | [VERDICT COURT](https://github.com/seeun-jang/verdict-ai-arena) | 레트로 법정 비주얼노벨 스타일의 AI 찬반 토론 게임 (Streamlit + Gemini) | [실행](https://verdict-ai-arena-seeun.streamlit.app/) |
 | [Who Is AI?](https://github.com/seeun-jang/Who-is-AI) | 웹소켓 기반 5인 실시간 AI 마피아(심리 추리) 게임 | [실행](https://seeun-jang.github.io/Who-is-AI/) |
-| [RE-ROLL](https://github.com/seeun-jang/RE-ROLL) | AI-Powered 2D Multiplayer Board Game with Interactive Mini-Games | |
+| [RE-ROLL](https://github.com/seeun-jang/RE-ROLL) | AI 미니게임과 주사위로 역전하는 5인 판타지 파티 게임 | [플레이](https://reroll-party.onrender.com/party/) |
 | [HazardScout-AI](https://github.com/seeun-jang/HazardScout-AI) | 위험 환경 점검용 AI 로봇 팔 · PMPH Team | |
-| [LOOP-AI-DB](https://github.com/seeun-jang/LOOP-AI-DB) | AI 기반 전공 학습 및 학습 이력 관리 시스템 | |
+| [LOOP AI](https://github.com/seeun-jang/LOOP-AI-DB) | AI 기반 전공 학습 이력 관리 시스템 (FastAPI + PostgreSQL) · Java 데스크톱판 [LOOP AI Manager](https://github.com/seeun-jang/JavaTermProject) | [실행](https://loop-ai-db.onrender.com) |
 | [Poly-Mate](https://github.com/seeun-jang/ThePolyMate) | 코기 메이트 Poly와 함께 학습·일정·건강·영감을 정리하는 개인 대시보드 (React) | [실행](https://seeun-jang.github.io/ThePolyMate/) |
 
 ## 🎮 게임 · 시뮬레이션
