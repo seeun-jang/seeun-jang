@@ -3,6 +3,7 @@
 **AI Software Engineering student** who designs, builds and ships AI-powered apps end to end, from LLM agents and multimodal tools to full-stack web services and games.
 I like turning an idea into something people can actually open and use: every featured project below is deployed and live.
 
+<p>
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
 <img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white" alt="Java">
 <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black" alt="C">
@@ -13,6 +14,7 @@ I like turning an idea into something people can actually open and use: every fe
 <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI">
 <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini">
 <img src="https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white" alt="Oracle">
+</p>
 
 ## Featured Projects
 
