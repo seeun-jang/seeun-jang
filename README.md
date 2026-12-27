@@ -1,8 +1,14 @@
 # Seeun (Meline) Jang
 
-**AI Software Engineering undergraduate · Backend & AI Agent Security**
+I'm an undergraduate in **AI Software Engineering** based in Seoul, South Korea, focused on **backend development, AI agents and applied AI security**. I build Python services, APIs, data-backed systems and reproducible evaluation environments, from architecture and implementation to testing and release. I also build user interfaces to make these systems accessible. I'm open to internships and early-career roles in Korea and abroad.
 
-I build Python APIs, database-backed services, and reproducible AI security experiments. Based in Seoul, South Korea, and open to internships and early-career roles in Korea and abroad.
+**Interests:** AI agent architectures, LLMs & RAG, multimodal AI, database systems, and AI security.
+
+**Highlights**
+- **Open-source AI security — [EVIDENARC](https://github.com/seeun-jang/EVIDENARC):** Built and published a model-independent runtime authorization and adversarial testing toolkit for AI agents under the MIT License, available on [PyPI](https://pypi.org/project/evidenarc/).
+- **AI agent security research — [MERIDIAN-AEGIS](https://github.com/seeun-jang/MERIDIAN-AEGIS):** Building a security intelligence platform for event provenance, session-isolated persistence, and downstream risk analysis through a human-led virtual studio.
+- **Backend engineering — [LOOP AI DB](https://github.com/seeun-jang/LOOP-AI-DB):** Designed a relational data model and FastAPI/PostgreSQL service for AI-assisted study management.
+- **AI agent hackathon — [NEXTERA](https://github.com/seeun-jang/NEXTERA):** Developed a GPU data-center decision agent with incident reasoning, safety checks, and human approval for the Trillion Agent AI Hackathon 2026 (Track 1).
 
 ## Featured Projects
 
