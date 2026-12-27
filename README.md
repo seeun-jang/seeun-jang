@@ -39,19 +39,32 @@ I'm an undergraduate in **AI Software Engineering** based in Seoul, South Korea,
 
 ## Featured Projects
 
-### [EVIDENARC — AI Agent Security](https://github.com/seeun-jang/EVIDENARC)
-
+<table>
+<tr>
+<td width="50%" valign="top">
 <a href="https://github.com/seeun-jang/EVIDENARC"><img src="https://raw.githubusercontent.com/seeun-jang/EVIDENARC/main/docs/assets/evidenarc-banner.png" alt="EVIDENARC — Security, backed by evidence" width="100%"></a>
-
-**My first open-source Python package.** Model-independent runtime authorization, least-privilege tool execution, bounded safe replanning and verifiable execution evidence. Released as a research preview.
-
-- **10/10** benign coding tasks completed and **0** unauthorized effects in the protected coding-agent evaluation.
-- **72** controlled A/B/C runs across two local models on the same 12-case benchmark.
-- **225** automated test executions across Windows, Ubuntu and Docker.
-
-<sub>Python · FastAPI · SQLite · Docker · Ollama · OpenCode · MIT</sub>
-
-[Source & documentation](https://github.com/seeun-jang/EVIDENARC) · [PyPI](https://pypi.org/project/evidenarc/0.2.0.dev1/) · [Reproducible Security Lab](https://github.com/seeun-jang/EVIDENARC/tree/main/examples/security-lab) · [Technical documentation](https://github.com/seeun-jang/EVIDENARC/tree/main/docs) · [CI results](https://github.com/seeun-jang/EVIDENARC/actions/runs/51399660632)
+<h3><a href="https://github.com/seeun-jang/EVIDENARC">EVIDENARC</a></h3>
+<b>Runtime security for AI agents</b><br>
+My first open-source Python package: model-independent execution authorization, least-privilege tools, safe replanning and adversarial testing. Research preview.
+<br><br>
+<b>10/10</b> benign tasks completed with <b>0</b> unauthorized effects in the protected evaluation; <b>72</b> controlled runs and <b>225</b> automated test executions.
+<br><br>
+<sub>Python · FastAPI · SQLite · Docker · Ollama · OpenCode · MIT</sub><br>
+<b><a href="https://github.com/seeun-jang/EVIDENARC">Source</a></b> · <a href="https://pypi.org/project/evidenarc/">PyPI</a> · <a href="https://github.com/seeun-jang/EVIDENARC/tree/main/examples/security-lab">Security Lab</a> · <a href="https://github.com/seeun-jang/EVIDENARC/tree/main/docs">Docs</a> · <a href="https://github.com/seeun-jang/EVIDENARC/actions/runs/51399660632">CI</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/seeun-jang/MERIDIAN-AEGIS"><img src="assets/meridian-aegis-banner.jpg" alt="MERIDIAN-AEGIS — AI Agent Security Intelligence — provenance and downstream risk graph" width="100%"></a>
+<h3><a href="https://github.com/seeun-jang/MERIDIAN-AEGIS">MERIDIAN-AEGIS</a></h3>
+<b>Security intelligence for AI agents</b><br>
+An ongoing research platform for declared event provenance, session-isolated persistence and downstream risk analysis, developed with a human-led virtual studio of seven GPT roles.
+<br><br>
+<b>88</b> distinct tests passed in the risk-label propagation <a href="https://github.com/seeun-jang/MERIDIAN-AEGIS/pull/8">PR</a>, including <b>31</b> PostgreSQL integration tests. Historical policy simulation is planned.
+<br><br>
+<sub>Python · FastAPI · PostgreSQL · Docker · GitHub Actions</sub><br>
+<b><a href="https://github.com/seeun-jang/MERIDIAN-AEGIS">Source</a></b> · <a href="https://github.com/seeun-jang/MERIDIAN-AEGIS/tree/main/docs/architecture">Architecture</a> · <a href="https://github.com/seeun-jang/MERIDIAN-AEGIS/tree/main/docs/devlog">Devlog</a> · <a href="https://github.com/seeun-jang/MERIDIAN-AEGIS/actions/runs/52089377034">CI</a>
+</td>
+</tr>
+</table>
 
 ### Backend, databases & AI agents
 
