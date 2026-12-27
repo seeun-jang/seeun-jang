@@ -53,7 +53,7 @@ My first open-source Python package: model-independent execution authorization, 
 <b><a href="https://github.com/seeun-jang/EVIDENARC">Source</a></b> · <a href="https://pypi.org/project/evidenarc/">PyPI</a> · <a href="https://github.com/seeun-jang/EVIDENARC/tree/main/examples/security-lab">Security Lab</a> · <a href="https://github.com/seeun-jang/EVIDENARC/tree/main/docs">Docs</a> · <a href="https://github.com/seeun-jang/EVIDENARC/actions/runs/51399660632">CI</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/seeun-jang/MERIDIAN-AEGIS"><img src="assets/meridian-aegis-banner.jpg" alt="MERIDIAN-AEGIS — AI Agent Security Intelligence — provenance and downstream risk graph" width="100%"></a>
+<a href="https://github.com/seeun-jang/MERIDIAN-AEGIS"><img src="https://raw.githubusercontent.com/seeun-jang/seeun-jang/main/assets/meridian-aegis-banner.jpg" alt="MERIDIAN-AEGIS — AI Agent Security Intelligence — provenance and downstream risk graph" width="100%"></a>
 <h3><a href="https://github.com/seeun-jang/MERIDIAN-AEGIS">MERIDIAN-AEGIS</a></h3>
 <b>Security intelligence for AI agents</b><br>
 An ongoing research platform for declared event provenance, session-isolated persistence and downstream risk analysis, developed with a human-led virtual studio of seven GPT roles.
